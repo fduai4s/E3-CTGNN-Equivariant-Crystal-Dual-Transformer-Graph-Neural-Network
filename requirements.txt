@@ -1,0 +1,8 @@
+torch
+e3nn
+pymatgen
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm
